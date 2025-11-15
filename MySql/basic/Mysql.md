@@ -70,3 +70,7 @@
 - 테이블에서 데이터를 삭제한다.
 - DELETE FROM [테이블] WHERE [조건]
 - DELETE FROM students WHERE name = 'Bob';
+
+
+# JOIN
+- 두개의 테이블의 정보를 한번에 보기위해 사용하는 연결어 
